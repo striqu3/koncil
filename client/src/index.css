@@ -52,22 +52,22 @@
 }
 
 :root {
-  /* Paleta Corporativa Elegante */
-  --primary: oklch(0.35 0.12 260); /* Azul-marinho profundo */
-  --primary-foreground: oklch(1 0 0); /* Branco */
-  --secondary: oklch(0.45 0.12 140); /* Verde-floresta */
-  --secondary-foreground: oklch(1 0 0);
-  --accent: oklch(0.65 0.18 50); /* Cobre/bronze */
-  --accent-foreground: oklch(1 0 0);
-  --muted: oklch(0.5 0.02 0); /* Cinza sofisticado */
-  --muted-foreground: oklch(0.3 0.01 0);
+  /* Paleta Corporativa Elegante - Koncil Brand */
+  --primary: #303c4b; /* Azul Koncil */
+  --primary-foreground: #ffffff; /* Branco */
+  --secondary: #5a7a9f; /* Azul claro complementar */
+  --secondary-foreground: #ffffff;
+  --accent: #303c4b; /* Azul Koncil como accent */
+  --accent-foreground: #ffffff;
+  --muted: #a0b0c0; /* Cinza sofisticado */
+  --muted-foreground: #505050;
   
-  /* Cores do gráfico (verde, bronze, azul) */
-  --chart-1: oklch(0.45 0.12 140); /* Verde-floresta */
-  --chart-2: oklch(0.65 0.18 50); /* Cobre/bronze */
-  --chart-3: oklch(0.35 0.12 260); /* Azul-marinho */
-  --chart-4: oklch(0.55 0.08 100); /* Verde-musgo */
-  --chart-5: oklch(0.60 0.15 40); /* Bronze claro */
+  /* Cores do gráfico - Tons de azul */
+  --chart-1: #303c4b; /* Azul Koncil */
+  --chart-2: #4a5a6f; /* Azul médio */
+  --chart-3: #6a7a8f; /* Azul claro */
+  --chart-4: #8a9aaf; /* Azul mais claro */
+  --chart-5: #aabacf; /* Azul muito claro */
   
   --radius: 0.5rem;
   --background: oklch(0.98 0.005 70); /* Branco quente */
@@ -85,8 +85,8 @@
   --ring: oklch(0.623 0.214 259.815);
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
+  --sidebar-accent: #303c4b;
+  --sidebar-accent-foreground: #ffffff;
   --sidebar-border: oklch(0.92 0.004 286.32);
   --sidebar-ring: oklch(0.623 0.214 259.815);
 }
