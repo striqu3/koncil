@@ -24,9 +24,9 @@ export const IMAGES = {
   globalExpansion: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/global-expansion-map-2pCNppnZaJtZhMjFpYL4oM.webp",
   businessGrowth: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/business-growth-chart-GbZTEinRMVTSr4yHrp9rDT.webp",
   teamWorkspace: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/executive-team-workspace-AhZ9GoeuXiqD3eqF72CuiC.webp",
-  rafaelPhoto: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/rafael-klein-iMm7SZmiwEQnqrhHwfnLHW.webp",
-  koncilLogo: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-01-iMm7SZmiwEQnqrhHwfnLHW.webp",
-  koncilLogoIcon: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-02-iMm7SZmiwEQnqrhHwfnLHW.webp",
+  rafaelPhoto: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/pasted_file_oHJkn1_image_9ff3ec80.png",
+  koncilLogo: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-01_5f2d6201.png",
+  koncilLogoIcon: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-02_924035b8.png",
 };
 
 // ============================================
