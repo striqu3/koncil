@@ -31,16 +31,13 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div className="container flex items-center justify-between py-4">
         {/* Logo */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center">
           <img
-            src={IMAGES.koncilLogoIcon}
+            src={IMAGES.koncilLogo}
             alt="Koncil"
-            className="h-8 w-auto"
+            className="h-16 w-auto"
             loading="lazy"
           />
-          <span className="[font-family:var(--font-display)] text-xl font-bold text-foreground hidden sm:inline">
-            Koncil
-          </span>
         </div>
 
         {/* Desktop Navigation */}

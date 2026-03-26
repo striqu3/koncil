@@ -99,9 +99,6 @@ export default function Footer() {
           <p>
             © {currentYear} {COMPANY.name}. Todos os direitos reservados.
           </p>
-          <p>
-            Desenvolvido com <span className="text-accent">♥</span> usando React + Vite + Tailwind CSS
-          </p>
         </div>
       </div>
     </footer>
