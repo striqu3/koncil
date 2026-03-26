@@ -1,4 +1,4 @@
-import { EXPERTISE, SITE_SECTIONS } from "@/lib/data";
+import { SERVICES, SITE_SECTIONS } from "@/lib/data";
 import * as Icons from "lucide-react";
 
 export default function Expertise() {
@@ -8,16 +8,16 @@ export default function Expertise() {
         {/* Header */}
         <div className="max-w-2xl mb-16 animate-fade-in-up">
           <h2 className="[font-family:var(--font-display)] text-4xl md:text-5xl font-bold text-foreground mb-4">
-            {SITE_SECTIONS.expertise.title}
+            {SITE_SECTIONS.services.title}
           </h2>
           <p className="text-lg text-muted-foreground">
-            {SITE_SECTIONS.expertise.subtitle}
+            {SITE_SECTIONS.services.subtitle}
           </p>
         </div>
 
         {/* Grid de Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {EXPERTISE.map((item, index) => {
+          {SERVICES.map((item, index) => {
             const IconComponent = Icons[item.icon as keyof typeof Icons] as any;
             return (
               <div

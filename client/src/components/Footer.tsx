@@ -1,4 +1,4 @@
-import { CONTACT, PROFILE } from "@/lib/data";
+import { CONTACT, COMPANY, FOUNDER } from "@/lib/data";
 import { Mail, Phone, Linkedin } from "lucide-react";
 
 export default function Footer() {
@@ -12,10 +12,10 @@ export default function Footer() {
           {/* About */}
           <div>
             <h3 className="[font-family:var(--font-display)] text-lg font-bold mb-4">
-              {PROFILE.name}
+              {COMPANY.name}
             </h3>
             <p className="text-background/80 text-sm leading-relaxed">
-              {PROFILE.subtitle}
+              {COMPANY.tagline}
             </p>
           </div>
 
@@ -25,10 +25,18 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  href="#expertise"
+                  href="#about"
                   className="text-background/80 hover:text-background transition-colors"
                 >
-                  Expertise
+                  Sobre
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  className="text-background/80 hover:text-background transition-colors"
+                >
+                  Serviços
                 </a>
               </li>
               <li>
@@ -45,14 +53,6 @@ export default function Footer() {
                   className="text-background/80 hover:text-background transition-colors"
                 >
                   Setores
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#koncil"
-                  className="text-background/80 hover:text-background transition-colors"
-                >
-                  Koncil
                 </a>
               </li>
             </ul>
@@ -97,7 +97,7 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row items-center justify-between text-sm text-background/70">
           <p>
-            © {currentYear} Rafael Klein. Todos os direitos reservados.
+            © {currentYear} {COMPANY.name}. Todos os direitos reservados.
           </p>
           <p>
             Desenvolvido com <span className="text-accent">♥</span> usando React + Vite + Tailwind CSS

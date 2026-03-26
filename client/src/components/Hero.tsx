@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { CONTACT, IMAGES, PROFILE, SITE_SECTIONS } from "@/lib/data";
+import { CONTACT, IMAGES, COMPANY, SITE_SECTIONS } from "@/lib/data";
 import { Mail, Linkedin } from "lucide-react";
 
 export default function Hero() {
@@ -31,9 +31,19 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 container py-20 md:py-32">
         <div className="max-w-2xl">
+          {/* Logo Koncil */}
+          <div className="mb-8 animate-fade-in-up">
+            <img
+              src={IMAGES.koncilLogo}
+              alt="Koncil - Gestão e Governança"
+              className="h-20 w-auto"
+              loading="lazy"
+            />
+          </div>
+
           {/* Main Title */}
           <h1 className="[font-family:var(--font-display)] text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 animate-fade-in-up">
-            {PROFILE.title}
+            {SITE_SECTIONS.hero.title}
           </h1>
 
           {/* Subtitle */}
@@ -43,7 +53,7 @@ export default function Hero() {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-foreground/80 mb-12 leading-relaxed max-w-xl animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-            {PROFILE.bio}
+            {COMPANY.longDescription}
           </p>
 
           {/* CTA Buttons */}
@@ -77,8 +87,8 @@ export default function Hero() {
           {/* Stats */}
           <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-8 animate-fade-in" style={{ animationDelay: "0.4s" }}>
             <div>
-              <div className="text-4xl font-bold text-accent [font-family:var(--font-display)] mb-2">21+</div>
-              <p className="text-sm text-muted-foreground">Anos de Experiência</p>
+              <div className="text-4xl font-bold text-accent [font-family:var(--font-display)] mb-2">Desde 2016</div>
+              <p className="text-sm text-muted-foreground">Transformando Negócios</p>
             </div>
             <div>
               <div className="text-4xl font-bold text-accent [font-family:var(--font-display)] mb-2">30+</div>

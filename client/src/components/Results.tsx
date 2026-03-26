@@ -59,7 +59,6 @@ export default function Results() {
 
     const isPercentage = result.metric.includes("%");
     const isPlus = result.metric.includes("+");
-    const hasPlus = result.metric.includes("+");
 
     let formatted = currentValue.toString();
     if (isPercentage) formatted += "%";
@@ -101,7 +100,7 @@ export default function Results() {
             >
               <div className="bg-card/80 backdrop-blur-sm rounded-lg p-8 shadow-sm border border-border/50 transition-all duration-300 hover:shadow-lg hover:bg-card h-full">
                 {/* Metric */}
-                <div className="metric-large mb-4 [font-family:var(--font-display)] text-accent">
+                <div className="metric-large mb-4">
                   {counters[result.id] !== undefined
                     ? formatMetric(result.id, counters[result.id])
                     : result.metric}
@@ -112,9 +111,9 @@ export default function Results() {
                   {result.description}
                 </p>
 
-                {/* Period */}
+                {/* Context */}
                 <p className="text-sm text-muted-foreground">
-                  {result.period}
+                  {result.context}
                 </p>
 
                 {/* Accent Line */}

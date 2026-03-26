@@ -1,6 +1,6 @@
 /**
- * DADOS CENTRALIZADOS - PORTFÓLIO RAFAEL KLEIN
- * Edite este arquivo para atualizar conteúdo do site
+ * DADOS CENTRALIZADOS - KONCIL GESTÃO E GOVERNANÇA
+ * Landing page com foco em Koncil (empresa) e Rafael Klein (proprietário/conselheiro)
  */
 
 // ============================================
@@ -8,10 +8,11 @@
 // ============================================
 export const CONTACT = {
   whatsapp: "+5541988820042",
-  whatsappMessage: "Olá Rafael! Vi seu portfólio e gostaria de conversar sobre consultoria estratégica.",
+  whatsappMessage: "Olá! Vi o site da Koncil e gostaria de conversar sobre consultoria estratégica para meu negócio.",
   email: "rafael.klein@koncil.com.br",
   linkedin: "https://linkedin.com/in/rafael-klein/",
   website: "https://www.koncil.com.br",
+  phone: "+5541988820042",
 };
 
 // ============================================
@@ -25,111 +26,128 @@ export const IMAGES = {
   teamWorkspace: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/executive-team-workspace-AhZ9GoeuXiqD3eqF72CuiC.webp",
   rafaelPhoto: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/rafael-klein-iMm7SZmiwEQnqrhHwfnLHW.webp",
   koncilLogo: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-01-iMm7SZmiwEQnqrhHwfnLHW.webp",
+  koncilLogoIcon: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-02-iMm7SZmiwEQnqrhHwfnLHW.webp",
 };
 
 // ============================================
-// INFORMAÇÕES PESSOAIS
+// KONCIL - EMPRESA (PROTAGONISTA)
 // ============================================
-export const PROFILE = {
+export const COMPANY = {
+  name: "Koncil",
+  tagline: "Gestão e Governança",
+  description: "Consultoria estratégica especializada em transformação de negócios, governança corporativa e crescimento escalável.",
+  longDescription: "A Koncil é uma empresa de consultoria focada em estratégia comercial, governança corporativa e transformação de negócios. Atuamos com empresas em diferentes estágios de maturidade - desde startups em crescimento até empresas consolidadas em busca de expansão internacional.",
+  mission: "Transformar empresas em líderes de mercado através de estratégia, governança e inovação.",
+  vision: "Ser referência em consultoria estratégica na América Latina.",
+  founded: "2016",
+  website: "https://www.koncil.com.br",
+};
+
+// ============================================
+// RAFAEL KLEIN - PROPRIETÁRIO/CONSELHEIRO
+// ============================================
+export const FOUNDER = {
   name: "Rafael Klein",
-  title: "Diretor Executivo & Conselheiro",
+  title: "Proprietário & Conselheiro",
   subtitle: "Estratégia Comercial | Marketing Multicanal | Expansão Internacional",
   yearsExperience: 21,
-  bio: "Executivo com mais de 21 anos de experiência em estratégia comercial, marketing multicanal e expansão internacional de negócios, atuando nos setores de tecnologia, agronegócio (AgTech) e saúde (HealthTech).",
-  longBio: `Conduzi projetos de crescimento sustentável com foco em performance, posicionamento de portfólio, gestão de canais de distribuição e transformação digital. Estruturei áreas comerciais, redes de revendas e operações internacionais, liderando a abertura de mercados na América Latina (LATAM) e implementando estratégias omnichannel com impacto mensurável.
+  bio: "Executivo com mais de 21 anos de experiência em estratégia comercial, marketing multicanal e expansão internacional de negócios.",
+  longBio: `Rafael Klein é executivo com mais de 21 anos de experiência em estratégia comercial, marketing multicanal e expansão internacional de negócios, atuando nos setores de tecnologia, agronegócio (AgTech) e saúde (HealthTech).
 
-Minha trajetória integra marketing, vendas consultivas e operações, com forte atuação em geração de demanda, CRM, planejamento estratégico, gestão por KPIs, ROI, ROAS e modelos de negócios escaláveis. Tenho perfil analítico, visão sistêmica de longo prazo, vivência internacional e mindset digital, combinando liderança estratégica com foco em resultados concretos.
+Conduziu projetos de crescimento sustentável com foco em performance, posicionamento de portfólio, gestão de canais de distribuição e transformação digital. Estruturou áreas comerciais, redes de revendas e operações internacionais, liderando a abertura de mercados na América Latina (LATAM) e implementando estratégias omnichannel com impacto mensurável.
 
-Fora do ambiente corporativo, valorizo o equilíbrio entre corpo e mente. Sou leitor assíduo e praticante de corrida de rua, participando inclusive de meias maratonas. Disciplina, foco e superação são valores que aplico tanto na vida pessoal quanto na profissional.`,
+Sua trajetória integra marketing, vendas consultivas e operações, com forte atuação em geração de demanda, CRM, planejamento estratégico, gestão por KPIs, ROI, ROAS e modelos de negócios escaláveis. Possui perfil analítico, visão sistêmica de longo prazo, vivência internacional e mindset digital, combinando liderança estratégica com foco em resultados concretos.
+
+Fora do ambiente corporativo, valoriza o equilíbrio entre corpo e mente. É leitor assíduo e praticante de corrida de rua, participando inclusive de meias maratonas.`,
 };
 
 // ============================================
-// EXPERTISE (COMPETÊNCIAS)
+// SERVIÇOS DA KONCIL
 // ============================================
-export const EXPERTISE = [
+export const SERVICES = [
   {
-    id: "estrategia",
-    title: "Estratégia Empresarial",
-    description: "Planejamento estratégico de longo prazo, análise de mercado, posicionamento competitivo e transformação digital.",
+    id: "estrategia-comercial",
+    title: "Estratégia Comercial",
+    description: "Planejamento estratégico de longo prazo, análise de mercado, posicionamento competitivo e modelos de negócios escaláveis.",
     icon: "Target",
   },
   {
     id: "governanca",
     title: "Governança Corporativa",
-    description: "Estruturação de governança, compliance, gestão de riscos e alinhamento de stakeholders.",
+    description: "Estruturação de governança, compliance, gestão de riscos, alinhamento de stakeholders e conformidade regulatória.",
     icon: "Shield",
   },
   {
-    id: "planejamento",
-    title: "Planejamento Estratégico",
-    description: "Desenvolvimento de roadmaps estratégicos, KPIs, métricas de performance e modelos de negócios escaláveis.",
-    icon: "BarChart3",
+    id: "transformacao-digital",
+    title: "Transformação Digital",
+    description: "Implementação de tecnologia, processos digitais, automação e modernização de operações.",
+    icon: "Zap",
   },
   {
-    id: "expansao",
-    title: "Expansão de Negócios",
+    id: "expansao-mercados",
+    title: "Expansão de Mercados",
     description: "Abertura de novos mercados, gestão de canais de distribuição, redes de revendas e operações internacionais.",
     icon: "Globe",
   },
   {
     id: "lideranca",
-    title: "Liderança Estratégica",
+    title: "Desenvolvimento de Liderança",
     description: "Gestão de equipes, desenvolvimento de líderes, cultura organizacional e transformação de pessoas.",
     icon: "Users",
   },
   {
-    id: "visao",
-    title: "Visão Sistêmica",
+    id: "inteligencia-negocio",
+    title: "Inteligência de Negócio",
     description: "Análise integrada de negócios, inteligência competitiva, tendências de mercado e oportunidades de crescimento.",
     icon: "Lightbulb",
   },
 ];
 
 // ============================================
-// RESULTADOS MENSURÁVEIS
+// RESULTADOS E IMPACTO
 // ============================================
 export const RESULTS = [
   {
     id: "vendas-internacionais",
     metric: "+6.200%",
     description: "Crescimento em vendas internacionais",
-    period: "Período de atuação",
+    context: "Sob liderança estratégica",
   },
   {
     id: "varejo",
     metric: "+1.000%",
     description: "Crescimento no canal varejo",
-    period: "Período de atuação",
+    context: "Transformação de canais",
   },
   {
     id: "oem",
     metric: "+300%",
     description: "Crescimento no canal OEM",
-    period: "Período de atuação",
+    context: "Estruturação de parcerias",
   },
   {
     id: "consolidado",
     metric: "+640%",
     description: "Crescimento consolidado",
-    period: "Período de atuação",
+    context: "Estratégia integrada",
   },
   {
     id: "paises",
     metric: "30+",
     description: "Países com presença",
-    period: "Atuação internacional",
+    context: "Expansão internacional",
   },
   {
     id: "revendas",
     metric: "1.000+",
     description: "Revendas estruturadas",
-    period: "Rede de distribuição",
+    context: "Rede de distribuição",
   },
   {
     id: "agtech",
     metric: "+7.500%",
     description: "Crescimento de faturamento (AgTech)",
-    period: "Koncil - Conselheiro",
+    context: "Transformação empresarial",
   },
 ];
 
@@ -157,7 +175,7 @@ export const SECTORS = [
   },
   {
     id: "varejo",
-    name: "Varejo",
+    name: "Varejo & E-commerce",
     description: "E-commerce, omnichannel, gestão de canais e experiência do consumidor.",
     icon: "ShoppingCart",
   },
@@ -170,52 +188,37 @@ export const SECTORS = [
 ];
 
 // ============================================
-// KONCIL - EMPRESA
-// ============================================
-export const KONCIL = {
-  name: "Koncil",
-  tagline: "Gestão e Governança",
-  description: "Empresa de consultoria especializada em gestão estratégica, governança corporativa e crescimento de negócios.",
-  role: "Conselheiro",
-  since: "fevereiro de 2016",
-  achievements: [
-    "Contribuição para transformação de empresa AgTech com +7.500% de crescimento em faturamento",
-    "Atração de investidores nacionais e internacionais",
-    "Integração de marketing, comercial, operações e finanças em nível de conselho",
-    "Promoção de crescimento sustentável e valorização organizacional",
-    "Consultoria em estruturação de negócios, governança corporativa e crescimento estratégico",
-  ],
-  website: "https://www.koncil.com.br",
-};
-
-// ============================================
 // SEÇÕES DO SITE
 // ============================================
 export const SITE_SECTIONS = {
   hero: {
-    title: "Estratégia Comercial & Expansão Internacional",
-    subtitle: "21+ anos transformando empresas em líderes de mercado",
-    cta: "Conversar sobre sua estratégia",
+    title: "Transformando Empresas em Líderes de Mercado",
+    subtitle: "Consultoria estratégica em gestão, governança e expansão internacional",
+    cta: "Conversar com um Consultor",
   },
-  expertise: {
-    title: "Áreas de Expertise",
-    subtitle: "Experiência consolidada em estratégia, governança e crescimento escalável",
+  about: {
+    title: "Sobre a Koncil",
+    subtitle: "Experiência consolidada em transformação de negócios",
+  },
+  founder: {
+    title: "Rafael Klein",
+    subtitle: "Proprietário & Conselheiro - 21+ anos de experiência",
+  },
+  services: {
+    title: "Nossos Serviços",
+    subtitle: "Soluções completas em estratégia, governança e transformação digital",
   },
   results: {
-    title: "Resultados Mensuráveis",
-    subtitle: "Impacto comprovado em crescimento de receita, expansão de mercados e transformação organizacional",
+    title: "Resultados Comprovados",
+    subtitle: "Impacto mensurável em crescimento de receita e transformação organizacional",
   },
   sectors: {
     title: "Setores de Atuação",
-    subtitle: "Experiência em tecnologia, agronegócio, saúde e varejo",
-  },
-  koncil: {
-    title: "Koncil - Gestão e Governança",
-    subtitle: "Conselheiro e estrategista de negócios",
+    subtitle: "Experiência em tecnologia, agronegócio, saúde, varejo e educação",
   },
   contact: {
-    title: "Vamos Conversar?",
-    subtitle: "Entre em contato para discutir sua estratégia de crescimento",
+    title: "Vamos Trabalhar Juntos?",
+    subtitle: "Entre em contato para discutir a estratégia de crescimento do seu negócio",
   },
 };
 
@@ -223,12 +226,12 @@ export const SITE_SECTIONS = {
 // SEO & METADADOS
 // ============================================
 export const SEO = {
-  title: "Rafael Klein - Consultoria Estratégica & Expansão Internacional",
-  description: "Executivo com 21+ anos de experiência em estratégia comercial, marketing multicanal e expansão internacional. Conselheiro da Koncil.",
-  keywords: "consultoria estratégica, expansão internacional, marketing multicanal, governança corporativa, liderança executiva",
-  author: "Rafael Klein",
+  title: "Koncil - Consultoria Estratégica em Gestão e Governança",
+  description: "Consultoria especializada em estratégia comercial, governança corporativa e transformação de negócios. Liderada por Rafael Klein com 21+ anos de experiência.",
+  keywords: "consultoria estratégica, governança corporativa, transformação digital, expansão internacional, liderança executiva",
+  author: "Koncil",
   locale: "pt-BR",
-  businessName: "Rafael Klein Consultoria",
+  businessName: "Koncil - Gestão e Governança",
   businessType: "ProfessionalService",
   phone: "+5541988820042",
   email: "rafael.klein@koncil.com.br",

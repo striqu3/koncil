@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import { CONTACT } from "@/lib/data";
+import { CONTACT, IMAGES } from "@/lib/data";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,10 +20,10 @@ export default function Header() {
   };
 
   const navItems = [
-    { label: "Expertise", id: "expertise" },
+    { label: "Sobre", id: "about" },
+    { label: "Serviços", id: "services" },
     { label: "Resultados", id: "results" },
     { label: "Setores", id: "sectors" },
-    { label: "Koncil", id: "koncil" },
     { label: "Contato", id: "contact" },
   ];
 
@@ -31,8 +31,16 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div className="container flex items-center justify-between py-4">
         {/* Logo */}
-        <div className="[font-family:var(--font-display)] text-2xl font-bold text-foreground">
-          Rafael Klein
+        <div className="flex items-center gap-2">
+          <img
+            src={IMAGES.koncilLogoIcon}
+            alt="Koncil"
+            className="h-8 w-auto"
+            loading="lazy"
+          />
+          <span className="[font-family:var(--font-display)] text-xl font-bold text-foreground hidden sm:inline">
+            Koncil
+          </span>
         </div>
 
         {/* Desktop Navigation */}
