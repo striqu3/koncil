@@ -27,6 +27,7 @@ export const IMAGES = {
   rafaelPhoto: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/pasted_file_oHJkn1_image_9ff3ec80.png",
   koncilLogo: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-01_5f2d6201.png",
   koncilLogoIcon: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/AF_logo-02_924035b8.png",
+  koncilSymbol: "https://d2xsxph8kpxj0f.cloudfront.net/310419663029603399/Rinh9RJQ2Uw66asWQorSs2/simbolo_3337ee45.png",
 };
 
 // ============================================

@@ -33,9 +33,9 @@ export default function Header() {
         {/* Logo */}
         <div className="flex items-center">
           <img
-            src={IMAGES.koncilLogo}
+            src={IMAGES.koncilSymbol}
             alt="Koncil"
-            className="h-16 w-auto"
+            className="h-12 w-12"
             loading="lazy"
           />
         </div>
